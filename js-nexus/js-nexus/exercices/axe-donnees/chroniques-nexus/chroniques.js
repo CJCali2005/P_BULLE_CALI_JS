@@ -15,14 +15,13 @@ export class Discovery {
    * Indique si la découverte est importante.
    */
   isImportant() {
-    // TODO
   }
 
   /**
    * Retourne l'année de la découverte.
    */
   year() {
-    // TODO
+    return
   }
 }
 
